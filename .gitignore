@@ -1,0 +1,53 @@
+# Java / Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!.mvn/wrapper/maven-wrapper.properties
+!**/src/main/**/target/
+!**/src/test/**/target/
+dependency-reduced-pom.xml
+mvnw
+mvnw.cmd
+.mvn/
+!**/src/main/**/.mvn/
+!**/src/test/**/.mvn/
+
+# IDE
+.idea/
+.idea/*
+!.idea/codeStyles/
+*.iml
+*.ipr
+*.iws
+*.log
+.classpath
+.project
+.settings/
+.metadata/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node.js / npm
+node_modules/
+*.log
+.npm
+.yarn
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Generated files
+dist/
+build/
+out/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3

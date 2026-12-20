@@ -1,0 +1,337 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ========================================
+   VAYUINTEL DESIGN SYSTEM
+======================================== */
+
+@layer base {
+  :root {
+    /* Original brand colours */
+    --color-deep-midnight-navy: #0B1725;
+    --color-dark-surface: #142233;
+    --color-air-force-blue: #739DB7;
+    --color-light-sky-blue: #A2C4DA;
+    --color-off-white: #F2F5F8;
+    --color-muted-slate: #8FA6BA;
+    --color-saffron: #FF9933;
+    --color-dark-card: #1A2B3F;
+    --color-dark-border: #26384D;
+
+    /* Light theme */
+    --theme-bg: #F2F5F8;
+    --theme-surface: #FFFFFF;
+    --theme-surface-hover: #E4ECF3;
+    --theme-text: #0B1725;
+    --theme-secondary: #475569;
+    --theme-muted: #526D80;
+    --theme-accent: #356780;
+    --theme-accent-hover: #244D65;
+    --theme-border: #CBD5E1;
+    --theme-saffron: #C2410C;
+
+    --theme-footer: #E8EEF4;
+    --theme-selected: #DFEAF2;
+
+    /* Typography */
+    --font-heading: 'Barlow Condensed', 'Oswald',
+      system-ui, sans-serif;
+
+    --font-body: 'Inter', 'Manrope',
+      system-ui, sans-serif;
+
+    color-scheme: light;
+  }
+
+  /* Dark theme */
+  .dark {
+    --theme-bg: #0B1725;
+    --theme-surface: #142233;
+    --theme-surface-hover: #1A2B3F;
+    --theme-text: #F2F5F8;
+    --theme-secondary: #B5C7D8;
+    --theme-muted: #A2C4DA;
+    --theme-accent: #A2C4DA;
+    --theme-accent-hover: #D2E5F2;
+    --theme-border: #26384D;
+    --theme-saffron: #FF9933;
+
+    --theme-footer: #081421;
+    --theme-selected: #263B50;
+
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--theme-bg);
+    color: var(--theme-text);
+    font-family: var(--font-body);
+
+    transition:
+      background-color 0.3s,
+      color 0.3s;
+
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-normal tracking-tight;
+  }
+
+  /* Global form elements */
+
+  input,
+  select,
+  textarea {
+    background-color: var(--theme-surface);
+    color: var(--theme-text);
+    border-color: var(--theme-border);
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--theme-muted);
+    opacity: 1;
+  }
+
+  input:focus,
+  select:focus,
+  textarea:focus {
+    outline-color: var(--theme-accent);
+  }
+
+  select option {
+    background-color: var(--theme-surface);
+    color: var(--theme-text);
+  }
+
+  /* Scrollbar */
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--theme-bg);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--theme-border);
+    border-radius: 999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--theme-accent);
+  }
+}
+
+/* ========================================
+   REUSABLE COMPONENTS
+======================================== */
+
+@layer components {
+
+  .btn-primary {
+    @apply px-6 py-2.5 font-medium rounded-md
+      transition-all duration-300 shadow-sm
+      hover:shadow-md;
+
+    background-color: #FF9933;
+    color: #0B1725;
+  }
+
+  .btn-primary:hover {
+    background-color: #F08020;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-2.5 font-medium rounded-md
+      border transition-all duration-300;
+
+    background-color: var(--theme-surface);
+    color: var(--theme-text);
+    border-color: var(--theme-border);
+  }
+
+  .btn-secondary:hover {
+    background-color: var(--theme-surface-hover);
+  }
+
+  .btn-outline {
+    @apply px-6 py-2.5 font-medium rounded-md
+      border transition-all duration-300;
+
+    color: var(--theme-accent);
+    border-color: var(--theme-accent);
+  }
+
+  .btn-outline:hover {
+    background-color: var(--theme-selected);
+  }
+
+  .card {
+    @apply rounded-lg shadow-sm border
+      transition-all duration-300;
+
+    background-color: var(--theme-surface);
+    border-color: var(--theme-border);
+    color: var(--theme-text);
+  }
+
+  .card:hover {
+    @apply shadow-md;
+  }
+
+  .section-padding {
+    @apply py-16 lg:py-24;
+  }
+
+  .container-large {
+    @apply max-w-7xl mx-auto px-6 sm:px-8 lg:px-12;
+  }
+
+  .container-medium {
+    @apply max-w-5xl mx-auto px-6 sm:px-8 lg:px-12;
+  }
+
+  .section-label {
+    @apply text-xs font-bold uppercase
+      tracking-[0.2em] mb-6;
+
+    color: var(--theme-accent);
+  }
+
+  /* Reusable dropdown for all pages */
+
+  .theme-dropdown {
+    @apply w-full px-4 py-3 rounded-lg
+      border cursor-pointer text-sm
+      transition-colors duration-300;
+
+    background-color: var(--theme-surface);
+    color: var(--theme-text);
+    border-color: var(--theme-border);
+  }
+
+  .theme-dropdown:focus {
+    outline: 2px solid var(--theme-accent);
+    outline-offset: 2px;
+  }
+}
+
+/* ========================================
+   GLOBAL THEME UTILITIES
+======================================== */
+
+@layer utilities {
+
+  .text-theme-primary {
+    color: var(--theme-text);
+  }
+
+  .text-theme-secondary {
+    color: var(--theme-secondary);
+  }
+
+  .text-theme-muted {
+    color: var(--theme-muted);
+  }
+
+  .text-theme-accent {
+    color: var(--theme-accent);
+  }
+
+  .text-theme-saffron {
+    color: var(--theme-saffron);
+  }
+
+  .bg-theme {
+    background-color: var(--theme-bg);
+  }
+
+  .bg-theme-surface {
+    background-color: var(--theme-surface);
+  }
+
+  .bg-theme-selected {
+    background-color: var(--theme-selected);
+  }
+
+  .border-theme {
+    border-color: var(--theme-border);
+  }
+
+  .text-gradient {
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+
+    background-image: linear-gradient(
+      to right,
+      #FF9933,
+      var(--theme-accent)
+    );
+  }
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.vayu-footer {
+  background-color: var(--theme-footer);
+  color: var(--theme-secondary);
+  border-top: 1px solid var(--theme-border);
+
+  transition:
+    background-color 0.3s,
+    color 0.3s;
+}
+
+.vayu-footer .footer-heading,
+.vayu-footer .footer-brand {
+  color: var(--theme-text);
+}
+
+.vayu-footer .footer-accent {
+  color: var(--theme-saffron);
+}
+
+.vayu-footer .footer-link {
+  color: var(--theme-secondary);
+}
+
+.vayu-footer .footer-link:hover {
+  color: var(--theme-accent);
+}
+
+/* ========================================
+   AIRCRAFT EXPLORER
+======================================== */
+
+.aircraft-label {
+  color: var(--theme-accent);
+}
+
+.aircraft-muted {
+  color: var(--theme-muted);
+}
+
+.aircraft-dropdown {
+  background-color: var(--theme-surface);
+  color: var(--theme-text);
+  border: 1px solid var(--theme-border);
+}
+
+.aircraft-dropdown:focus {
+  outline: 2px solid var(--theme-accent);
+  outline-offset: 2px;
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" preserveAspectRatio="xMidYMid slice">
+  <rect width="600" height="800" fill="#1a2b3f"/>
+  <circle cx="300" cy="250" r="100" fill="#739DB7" opacity="0.3"/>
+  <rect x="200" y="380" width="200" height="300" fill="#739DB7" opacity="0.3"/>
+  <text x="300" y="750" font-family="system-ui, sans-serif" font-size="14" fill="#8FA6BA" text-anchor="middle">Legend Portrait Placeholder</text>
+</svg>
