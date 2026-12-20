@@ -468,9 +468,6 @@ This is an independent educational project and is not an official Indian Air For
 **Indian Aviation. Heritage. Intelligence.**
 
 *Built with curiosity. Inspired by courage. Powered by intelligence.*
-## License
-
-MIT
 
 ## Disclaimer
 
